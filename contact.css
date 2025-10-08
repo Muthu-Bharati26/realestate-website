@@ -1,0 +1,120 @@
+h2{
+    text-align: center;
+    margin: 20px;
+}
+.contact1{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 50px;
+}
+.form{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-right: 100px;
+   
+}
+
+.img{
+    display: flex;
+    flex-wrap: wrap;
+    
+    
+}
+
+.form label{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.form input{
+    padding: 7px;
+    width: 500px;
+    border-radius: 15px;
+    border-width: 5px;
+    margin-bottom: 10px;
+}
+
+.form textarea{
+    padding: 7px;
+    border-radius: 15px;
+    border-width: 8px;
+    margin-bottom: 10px;
+    width:500px ;
+    height: 150px;
+}
+
+.form button{
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
+
+.form button:hover {
+    background-color: darkblue; /* Change color on hover */
+    transform: scale(1.05);
+}
+
+/*contact*/
+.con{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.contact{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: start;
+    margin: 50px;
+
+}
+.contact div{
+    color: white;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+.contact div h2{
+    color: blue;
+}
+.contact div h4 a{
+    color:white
+}
+.contact div h4 a:hover{
+    transform: scale(1.05);
+    cursor: pointer; 
+    transition: all 0.3s ease;
+}
+.phone i{
+    margin-right: 10px;
+    cursor: pointer;
+}
+.contact h4{
+    font-size: 20px;
+}
+
+.last{
+    margin-left: 50px;
+    margin-right: 50px;
+    color: white;
+    margin-bottom: 20px;
+    font-size: 5px;
+}
+.last hr{
+    color: grey;
+    padding: 7px;
+}
+.last h4{
+    font-size: 20px;
+    
+}
+.last h4 a{
+    color: white;
+}

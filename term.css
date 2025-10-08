@@ -1,0 +1,84 @@
+.top{
+    margin: 40px;
+    color: orange;
+}
+.top h3{
+    color: black;
+}
+
+.term{
+    margin-top: 40px;
+}
+.term div{
+    margin-left: 80px;
+    margin-right: 80px;
+}
+
+.term div h5{
+    color:grey;
+    margin-left: 90px;
+}
+#phone{
+   color: black;
+}
+
+/*contact*/
+.con{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.contact{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: start;
+    margin: 50px;
+
+}
+.contact div{
+    color: white;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+.contact div h2{
+    color: blue;
+}
+.contact div h4 a{
+    color:white
+}
+.contact div h4 a:hover{
+    transform: scale(1.05);
+    cursor: pointer; 
+    transition: all 0.3s ease;
+}
+.phone i{
+    margin-right: 10px;
+    cursor: pointer;
+}
+.contact h4{
+    font-size: 20px;
+}
+
+
+.last{
+    margin-left: 50px;
+    margin-right: 50px;
+    color: white;
+    margin-bottom: 20px;
+    font-size: 5px;
+}
+.last hr{
+    color: grey;
+    padding: 7px;
+}
+.last h4{
+    font-size: 20px;
+    
+}
+.last h4 a{
+    color: white;
+}

@@ -1,0 +1,282 @@
+
+.homepage {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh; /* Full viewport height */
+    text-align: center;
+    flex-direction: column; /* Stack elements vertically */
+    gap: 20px; /* Add space between elements */
+}
+
+.homepage img {
+    width: 100%;
+    height: 100%; /* Ensure the image covers the full height */
+    object-fit: cover; /* Ensures the image scales properly */
+    position: absolute;
+    z-index: 0; /* Send the image to the background */
+}
+
+.homepage h1 {
+    position: relative;
+    z-index: 1; /* Place the text on top of the image */
+    color: white; /* White text for visibility */
+    font-size: 3rem; /* Adjust size as needed */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Add a shadow for better readability */
+    margin: 0; /* Remove default margin */
+}
+
+.homepage h4 {
+    position: relative;
+    z-index: 1; /* Place the text on top of the image */
+    color: white; /* White text for visibility */
+    font-size: 2rem; /* Adjust size as needed */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Add a shadow for better readability */
+    margin: 0; /* Remove default margin */
+}
+
+.homepage button {
+    position: relative;
+    z-index: 1; /* Place the button on top of the image */
+    color: white; /* White text for visibility */
+    background-color: blue; /* Button background color */
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px; /* Adjust padding for button size */
+    font-size: 1rem; /* Font size for button text */
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.homepage button:hover {
+    background-color: darkblue; /* Change color on hover */
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+.service{
+    text-align: center;
+    margin: 15px;
+    padding: 15px;
+}
+
+/*properties*/
+.Propertiesshow{
+    display:flex ;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.boxshow{
+    width:300px;
+    height: 400px;
+    border-radius: 10px;
+    border-color:blue;
+    border-width: 5px;
+    border-style: solid;
+    display: flex;
+    flex-wrap: wrap;
+    background-color:white;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    margin: 5px;
+}
+.boxshow img{
+    border-radius: 5px;
+    height: auto;
+}
+
+.boxshow h4{
+    color:black;
+}
+.boxshow button{
+    border-radius: 10px;
+    background-color: blue;
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border: none;
+    color: white;
+}
+.boxshow button:hover {
+    background-color: darkblue; /* Change color on hover */
+    transform: scale(1.05); /* Slight zoom effect on hover */
+
+}
+
+.pro{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+.more-properties {
+    text-align: center; /* Center-aligns the content */
+    margin: 20px 0; /* Adds spacing around the section */
+}
+
+.more-properties p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: black; /* Adjust text color as needed */
+}
+
+.more-properties button {
+    padding: 10px 20px;
+    background-color: blue; /* Button background color */
+    color: white; /* Button text color */
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth hover effect */
+}
+
+.more-properties button:hover {
+    background-color: darkblue; /* Change button color on hover */
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+
+/* Help Center */
+.helpcenter {
+    background-color:black;
+    color: white;
+    display: flex;
+    flex-direction: row; /* Align items horizontally */
+    justify-content: space-between; /* Space out content */
+    align-items: center; /* Center items vertically */
+    margin: 25px 0;
+    padding: 20px; /* Add padding for spacing */
+    gap: 20px; /* Add space between content sections */
+}
+
+.helpcenter div {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: center; /* Center vertically within the container */
+    align-items: flex-start; /* Align content to the left */
+    max-width: 60%; /* Control the width of text and button */
+    margin-left: 30px;
+}
+
+.helpcenter h1 {
+    margin: 10px 0;
+}
+
+.helpcenter p {
+    margin: 10px 0;
+    line-height: 1.6; /* Improve readability */
+}
+
+.helpcenter button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    cursor: pointer; /* Change cursor to pointer on hover */
+    transition: all 0.3s ease; /* Smooth hover effect */
+}
+
+.helpcenter button:hover {
+    background-color: darkblue; /* Change color on hover */
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+.helpcenter img {
+    max-width: 35%; /* Adjust image size */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 10px; /* Optional: Add rounded corners */
+}
+
+/*contact*/
+.con{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.contact{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: start;
+    margin: 50px;
+
+}
+.contact div{
+    color: white;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+.contact div h2{
+    color: blue;
+}
+.contact div h4 a{
+    color:white
+}
+.contact div h4 a:hover{
+    transform: scale(1.05);
+    cursor: pointer; 
+    transition: all 0.3s ease;
+}
+.phone i{
+    margin-right: 10px;
+    cursor: pointer;
+}
+.contact h4{
+    font-size: 20px;
+}
+
+.last{
+    margin-left: 50px;
+    margin-right: 50px;
+    color: white;
+    margin-bottom: 20px;
+    font-size: 5px;
+}
+.last hr{
+    color: grey;
+    padding: 7px;
+}
+.last h4{
+    font-size: 20px;
+    
+}
+.last h4 a{
+    color: white;
+}
+
+/*login*/
+.modal-content {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+  
+  .modal-header {
+    background-color: blue;
+    color: white;
+    border-bottom: none;
+  }
+  
+  .modal-body {
+    padding: 20px;
+  }
+  
+  .nav-tabs .nav-link {
+    border-radius: 0;
+  }
+  
+  .nav-tabs .nav-link.active {
+    background-color: blue;
+    color: white;
+  }
+  
+
+
+
+
